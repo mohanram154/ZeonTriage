@@ -1,0 +1,52 @@
+{
+  "data": "data/intake_synthetic.csv",
+  "n_train": 24000,
+  "n_test": 6000,
+  "median_latency_ms": 4.1,
+  "results": [
+    {
+      "system": "First-come-first-served (no triage)",
+      "accuracy": 0.3302,
+      "cost_per_patient": 3.6945,
+      "emergency_recall": 0.0,
+      "emergency_recall_no_abstain_credit": 0.0,
+      "emergency_recall_strict_level1": 0.0,
+      "emergencies_missed": 234,
+      "n_emergencies": 234,
+      "abstain_rate": 0.0
+    },
+    {
+      "system": "Plain-accuracy model (argmax)",
+      "accuracy": 0.931,
+      "cost_per_patient": 0.5607,
+      "emergency_recall": 0.8462,
+      "emergency_recall_no_abstain_credit": 0.8462,
+      "emergency_recall_strict_level1": 0.8162,
+      "emergencies_missed": 36,
+      "n_emergencies": 234,
+      "abstain_rate": 0.0
+    },
+    {
+      "system": "Cost-aware model + abstain",
+      "accuracy": 0.9018,
+      "cost_per_patient": 0.1962,
+      "emergency_recall": 0.9829,
+      "emergency_recall_no_abstain_credit": 0.8248,
+      "emergency_recall_strict_level1": 0.812,
+      "emergencies_missed": 4,
+      "n_emergencies": 234,
+      "abstain_rate": 0.0548
+    },
+    {
+      "system": "Full Zeon Triage (rules + cost-aware + abstain)",
+      "accuracy": 0.8637,
+      "cost_per_patient": 0.3055,
+      "emergency_recall": 0.9872,
+      "emergency_recall_no_abstain_credit": 0.8846,
+      "emergency_recall_strict_level1": 0.8162,
+      "emergencies_missed": 3,
+      "n_emergencies": 234,
+      "abstain_rate": 0.0442
+    }
+  ]
+}
