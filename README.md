@@ -5,6 +5,15 @@
 An AI-powered OPD (Outpatient Department) triage decision-support system that analyzes patient intake details and free-text complaints to recommend a **triage priority level (1–5), medical department, and potential red-flag symptoms** within milliseconds.
 
 Zeon Triage combines machine learning, clinical safety rules, cost-sensitive prediction, and an abstention mechanism to help healthcare staff prioritize patients more safely.
+## Output:
+1)
+<img width="1707" height="1016" alt="Screenshot 2026-12-03 130933" src="https://github.com/user-attachments/assets/ee87da34-90c1-4e49-a8cb-e5cc5003872b" />
+2)
+<img width="1705" height="942" alt="Screenshot 2026-12-03 131224" src="https://github.com/user-attachments/assets/5c57f1c2-2f33-48fb-8c9f-1ab40b7790dc" />
+3)
+<img width="1682" height="523" alt="Screenshot 2026-12-03 131233" src="https://github.com/user-attachments/assets/1e53d0ee-58e5-41e5-ad7f-9e13d908d2a3" />
+4)
+<img width="1710" height="677" alt="Screenshot 2026-12-03 131241" src="https://github.com/user-attachments/assets/1b05304f-d26b-4559-92f9-3d99bb98c2ec" />
 
 > **Core Principle:** Patient safety comes before prediction accuracy. When the system is uncertain, it recommends immediate nurse assessment rather than making an unreliable decision.
 
