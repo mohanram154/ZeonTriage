@@ -417,7 +417,7 @@ If the original dataset uses different column names, update `COLUMN_MAP` at the 
 
 **Team Name:** Team Zeon
 
-**Event:** Zenith 2K26
+**Event:** HackZ 2026
 
 **Problem Statement:** HC-01 – OPD Triage Assistant
 
