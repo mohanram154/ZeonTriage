@@ -1,6 +1,6 @@
 # 🏥 Zeon Triage – OPD Triage Assistant
 
-### Zenith 2K26 | HC-01 | Team Zeon
+### HackZ 2026 | HC-01 | Team Zeon
 
 An AI-powered OPD (Outpatient Department) triage decision-support system that analyzes patient intake details and free-text complaints to recommend a **triage priority level (1–5), medical department, and potential red-flag symptoms** within milliseconds.
 
